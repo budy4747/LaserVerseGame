@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3qcfior6ht6w"
+path="res://.godot/imported/level complete.mp3-7a78ada52ca8192ff5e33ef3a28f3489.mp3str"
+
+[deps]
+
+source_file="res://docs/Sound/level complete.mp3"
+dest_files=["res://.godot/imported/level complete.mp3-7a78ada52ca8192ff5e33ef3a28f3489.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

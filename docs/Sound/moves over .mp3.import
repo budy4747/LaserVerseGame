@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dppswr44qs3k"
+path="res://.godot/imported/moves over .mp3-d0f8ffa5e4197014931cb67fd72673a2.mp3str"
+
+[deps]
+
+source_file="res://docs/Sound/moves over .mp3"
+dest_files=["res://.godot/imported/moves over .mp3-d0f8ffa5e4197014931cb67fd72673a2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

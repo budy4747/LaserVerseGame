@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bfi288eyjc5e0"
+path="res://.godot/imported/on Tap bloack.mp3-a812be6b7376658470c16e4111d6fab2.mp3str"
+
+[deps]
+
+source_file="res://docs/Sound/on Tap bloack.mp3"
+dest_files=["res://.godot/imported/on Tap bloack.mp3-a812be6b7376658470c16e4111d6fab2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
