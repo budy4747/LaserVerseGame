@@ -1,0 +1,26 @@
+// This is the root directory of the Godot Android gradle build.
+pluginManagement {
+    apply from: 'config.gradle'
+
+    plugins {
+        id 'com.android.application' version versions.androidGradlePlugin
+        id 'org.jetbrains.kotlin.android' version versions.kotlinVersion
+        id 'com.android.fused-library' version versions.androidGradlePlugin
+        id 'com.android.library' version versions.androidGradlePlugin
+        id 'com.android.asset-pack' version versions.androidGradlePlugin
+    }
+    repositories {
+        // Alternate official Google Maven endpoint. This helps when the
+        // dl.google.com endpoint is slow or temporarily timing out.
+        maven { url = 'https://maven.google.com' }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url = "https://plugins.gradle.org/m2/" }
+        maven { url = "https://central.sonatype.com/repository/maven-snapshots/"}
+    }
+}
+
+include ':assetPackInstallTime'
+include ':dataLib'
+include ':fusedDepsLib'
