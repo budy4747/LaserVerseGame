@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3]
+
+[resource]
+default_font_size = 16
+Label/colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+Button/colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+Button/colors/font_disabled_color = Color(0.580392, 0.639216, 0.721569, 1)
